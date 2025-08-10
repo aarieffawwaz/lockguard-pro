@@ -1,14 +1,20 @@
-# LOCKGUARDPROJECT  
-Project of IoT Design & Application LockGuard  
-BINUS UNIVERSITY  
+# LOCKGUARD PRO  
+Proyek IoT Adaptif untuk Keamanan dan Integritas Logistik Berbasis AI  
+GEMASTIK XVIII 2025 | Cabang: Piranti Cerdas, Sistem Benam & IoT  
+Universitas Bina Nusantara  
 
-**Team Members:**  
+## Anggota Tim  
+- Aarief Fawwaz Satriahutama (2602199084)  
 - Ferry Rachman Kurniawan (2602135401)  
 - Adzin Zhalifunnas (2602063144)  
-- Aarief Fawwaz Satriahutama (2602199084)  
+
+## Struktur Folder  
+- `lib`  
+  Berisi source code aplikasi Flutter untuk mobile.  
+
+- `LockGuardV2.3`  
+  Berisi source code firmware ESP32 (mikrokontroler).  
 
 ---
 
-**Folder Structure:**  
-- `lib` -> This folder contains the Flutter application source code.  
-- `LockGuardV2.3` -> This folder contains the ESP32 firmware source code.  
+Proyek ini dikembangkan untuk kompetisi GEMASTIK XVIII 2025 sebagai solusi IoT inovatif di bidang keamanan logistik dengan fitur GPS tracking, solenoid lock, dan AI Image Recognition.
