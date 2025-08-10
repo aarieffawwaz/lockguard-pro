@@ -1,9 +1,14 @@
-# LOCKGUARDPROJECT
-Project of IOT Design &amp; 
+# LOCKGUARDPROJECT  
+Project of IoT Design & Application LockGuard  
+BINUS UNIVERSITY  
 
-Application Lockguard BINUS UNIVERSITY
+**Team Members:**  
+- Ferry Rachman Kurniawan (2602135401)  
+- Adzin Zhalifunnas (2602063144)  
+- Aarief Fawwaz Satriahutama (2602199084)  
 
-AARIEF FAWWAZ SATRIAHUTAMA 2602199084 - RAFI YAHYA ACPRIDAN 2602172920 
+---
 
-lib -> This is the flutter coding.
-LockGuardV2.3 -> This is the ESP32 coding.
+**Folder Structure:**  
+- `lib` -> This folder contains the Flutter application source code.  
+- `LockGuardV2.3` -> This folder contains the ESP32 firmware source code.  
